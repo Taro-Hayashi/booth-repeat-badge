@@ -69,3 +69,7 @@ npm run build:firefox
 ```
 
 詳細仕様は [docs/spec.md](docs/spec.md)、プライバシーポリシー用説明文は [docs/privacy-policy.md](docs/privacy-policy.md) を参照してください。
+
+## ライセンス
+
+MIT License

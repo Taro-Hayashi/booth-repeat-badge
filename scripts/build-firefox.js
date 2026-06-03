@@ -25,6 +25,7 @@ manifest.background = {
 fs.writeFileSync(path.join(outDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
 
 [
+  "LICENSE",
   "src/background.js",
   "src/browser-api.js",
   "src/content.css",

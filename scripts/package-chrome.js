@@ -9,6 +9,7 @@ const packageJson = JSON.parse(fs.readFileSync(path.join(root, "package.json"), 
 const outDir = path.join(root, "packages");
 const outFile = path.join(outDir, `${packageJson.name}-chrome-${packageJson.version}.zip`);
 const files = [
+  "LICENSE",
   "manifest.json",
   "icons/icon16.png",
   "icons/icon48.png",

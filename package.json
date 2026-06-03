@@ -2,6 +2,7 @@
   "name": "booth-repeat-badge",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "build:firefox": "node scripts/build-firefox.js",
     "check": "node scripts/check.js",
