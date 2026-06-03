@@ -1,0 +1,12 @@
+{
+  "name": "booth-repeat-badge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:firefox": "node scripts/build-firefox.js",
+    "check": "node scripts/check.js",
+    "package:chrome": "node scripts/package-chrome.js",
+    "package:firefox": "node scripts/package-firefox.js"
+  },
+  "devDependencies": {}
+}

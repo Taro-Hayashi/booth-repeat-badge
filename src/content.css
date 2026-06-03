@@ -1,0 +1,18 @@
+.brb-repeat-badge {
+  margin-left: 6px;
+  background: #20c997 !important;
+  color: #fff !important;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.brb-repeat-badge[data-brb-state="checking"],
+.brb-repeat-badge[data-brb-state="single"] {
+  background: #adb5bd !important;
+  opacity: 0.75;
+}
+
+.brb-repeat-badge[data-brb-state="error"] {
+  background: #868e96 !important;
+  opacity: 0.75;
+}
