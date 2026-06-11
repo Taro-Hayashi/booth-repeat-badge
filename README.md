@@ -1,5 +1,8 @@
 # BOOTH リピーターバッジ
 
+- [Chrome Web Store](https://chromewebstore.google.com/detail/fbmmflnielmhljhkpahdphlpiibdjepf)
+- [Firefox Add-ons](https://addons.mozilla.org/ja/firefox/addon/booth-repeat-badge/)
+
 BOOTHのショップ管理画面の注文一覧で、リピーター購入者の注文カードに「リピーター」ラベルを追加するChrome / Firefox向けWebExtensions拡張です。
 
 ## 検証済み
